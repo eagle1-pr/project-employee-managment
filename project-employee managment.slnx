@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="project-employee managment/project-employee managment.vcxproj" Id="8c180666-97b0-4cda-bb8d-67f0492ac6da" />
+</Solution>
